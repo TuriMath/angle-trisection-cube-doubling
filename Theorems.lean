@@ -2,3 +2,4 @@
 import Theorems.TrisectionAndCubeDoubling.A
 import Theorems.TrisectionAndCubeDoubling.B
 import Theorems.TrisectionAndCubeDoubling.Equiv
+import Theorems.TrisectionAndCubeDoubling.Proof

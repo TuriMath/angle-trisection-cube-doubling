@@ -1,0 +1,14 @@
+{
+  "slug": "TrisectionAndCubeDoubling",
+  "issue": "TuriMath/angle-trisection-cube-doubling#1",
+  "tier": 2,
+  "source": "Wantzel 1837; Wikipedia 'Angle trisection' and 'Doubling the cube'; Freek 100 item 8",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["IntermediateField.adjoin.finrank", "IntermediateField.restrictScalars_adjoin_eq_sup", "Module.finrank_mul_finrank", "IntermediateField.finrank_dvd_of_le_right", "minpoly.eq_of_irreducible_of_monic", "minpoly.degree_le_of_ne_zero", "Polynomial.irreducible_of_degree_le_three_of_not_isRoot", "IsIntegrallyClosed.isIntegral_iff", "Real.cos_three_mul", "Real.cos_arccos", "TuriMath.TrisectionAndCubeDoubling.equiv"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved in coordinates (statement B) and transported by the locked equiv. Constructible points lie in an inductive tower of square-root extensions of Q (finrank a power of 2). Cube: e = |pq|^2 lies in a tower field, f = e^2/2 satisfies f^3 = 2, irreducible X^3-2 has degree 3. Angle: cos(pi/9) = z has z^2 in the tower (ratio of squared lengths), z recovered as 1/(2(4z^2-3)), so 2z is a root of irreducible X^3-3X-1. Rational-root irreducibility via IsIntegrallyClosed."
+}
