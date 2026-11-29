@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+def85ea2254186f495f25e34b347524113e6d20cb442270292f3d7716d3f6240  Theorems/TrisectionAndCubeDoubling/A.lean
+e022422ad2d5e2fc872a8584d4fd0dd4549495975f669c7181626d30610dc7ea  Theorems/TrisectionAndCubeDoubling/B.lean
+8c2d242c14d19270b01e1b18b95a2810388a78c70b32dd484ae5dad688f65b6c  Theorems/TrisectionAndCubeDoubling/Equiv.lean
