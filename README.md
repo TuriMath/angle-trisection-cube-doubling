@@ -1,13 +1,17 @@
 # Impossibility of trisecting the angle and doubling the cube
 
-A general angle cannot be trisected, and a cube cannot be doubled, with compass and straightedge alone.
+Not every angle can be trisected (60° cannot), and a cube cannot be doubled, with compass and straightedge alone.
 
-**Source:** Wikipedia, "Angle trisection"; Freek Wiedijk, *Formalizing 100 Theorems*, item 8.
+**Source:** Wikipedia, "Angle trisection" and "Doubling the cube" (after Wantzel, 1837); Freek Wiedijk, *Formalizing 100 Theorems*, item 8.
+
 **Status:** verified, Tier 2.
+
+**Prior work:** Freek's list already links a Lean formalization of this result (by Weiyi Wang). We make no claim of being first; this version comes with two blind statements and a checked equivalence.
 
 ## What is checked
 
 `Theorems/TrisectionAndCubeDoubling/Proof.lean` proves `main : A.Statement`, with the gate green and no `sorry` or extra axioms.
+
 `A.lean` and `B.lean` are two independent Lean statements of the theorem, written without seeing each other. `Equiv.lean` proves they are equivalent. To judge whether the theorem is the right one, read `A.lean`.
 
 ## Proof
